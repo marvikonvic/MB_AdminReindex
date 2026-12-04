@@ -1,8 +1,8 @@
 # MB_AdminReindex
 
 [![Version](https://img.shields.io/badge/version-1.0.2-0A66C2.svg)](https://github.com/marvikonvic/MB_AdminReindex)
-[![Magento](https://img.shields.io/badge/Magento-2.4.7--p3%20tested-EE672F.svg?logo=magento&logoColor=white)](https://github.com/marvikonvic/MB_AdminReindex)
-[![PHP](https://img.shields.io/badge/PHP-8.1--8.3-777BB4.svg?logo=php&logoColor=white)](https://www.php.net/)
+[![Magento](https://img.shields.io/badge/Magento-2.4.9%20tested-EE672F.svg?logo=magento&logoColor=white)](https://github.com/marvikonvic/MB_AdminReindex)
+[![PHP](https://img.shields.io/badge/PHP-8.1--8.5-777BB4.svg?logo=php&logoColor=white)](https://www.php.net/)
 [![License](https://img.shields.io/badge/license-GPL--3.0--only-2EA44F.svg)](LICENSE)
 
 Magento 2 Admin module that adds **Reindex** and **Reindex ALL** actions below
@@ -26,12 +26,14 @@ ne uspe.
 
 ## Testiranje i kompatibilnost
 
-Modul je testiran na staging okruženju sa:
+Testirane kombinacije:
 
-- Magento Open Source **2.4.7-p3**
-- PHP 8.1, 8.2 i 8.3
+- Magento Open Source **2.4.7-p3** sa PHP 8.1, 8.2 i 8.3.
+- Magento Open Source **2.4.9** sa PHP **8.5.4**.
 
-Staging test obuhvata prikaz Admin menija, ACL pristup, reindeksiranje izabranih
+Composer paket prihvata PHP 8.1–8.5. Koristite verziju PHP-a koju podržava vaša verzija Magento platforme.
+
+Staging test na Magento 2.4.7-p3 obuhvatio je prikaz Admin menija, ACL pristup, reindeksiranje izabranih
 indeksera, **Reindex ALL** bez selekcije i obradu Magento dependency/shared-index
 scenarija.
 
@@ -84,12 +86,14 @@ only once per request, and continues with the remaining indexers when one indexe
 
 ## Testing and compatibility
 
-The module was tested on a staging environment with:
+Tested combinations:
 
-- Magento Open Source **2.4.7-p3**
-- PHP 8.1, 8.2 and 8.3
+- Magento Open Source **2.4.7-p3** with PHP 8.1, 8.2 and 8.3.
+- Magento Open Source **2.4.9** with PHP **8.5.4**.
 
-The staging test covered the Admin menu, ACL access, selected-indexer reindexing,
+The Composer package accepts PHP 8.1–8.5. Use a PHP version supported by your Magento release.
+
+The staging test on Magento 2.4.7-p3 covered the Admin menu, ACL access, selected-indexer reindexing,
 **Reindex ALL** without a selection, and Magento dependency/shared-index scenarios.
 
 ## Installation
