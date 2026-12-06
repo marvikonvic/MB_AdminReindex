@@ -1,6 +1,6 @@
 # MB_AdminReindex compatibility test report
 
-[Srpski README](../../README.md) · [English README](../../README.en.md)
+[Srpski README](../../README.sr.md) · [English README](../../README.md)
 
 ## Previously recorded Magento checks
 

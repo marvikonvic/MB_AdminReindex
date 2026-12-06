@@ -1,6 +1,6 @@
 # MB_AdminReindex technical documentation
 
-[Srpski README](../README.md) · [English README](../README.en.md)
+[Srpski README](../README.sr.md) · [English README](../README.md)
 
 ## How reindexing works
 

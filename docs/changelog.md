@@ -1,6 +1,6 @@
 # MB_AdminReindex version history
 
-[Srpski README](../README.md) · [English README](../README.en.md)
+[Srpski README](../README.sr.md) · [English README](../README.md)
 
 ## PHP 8.4 and 8.5 support on main
 
