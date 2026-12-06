@@ -5,95 +5,95 @@
 [![PHP](https://img.shields.io/badge/PHP-8.1--8.5-777BB4.svg?logo=php&logoColor=white)](composer.json)
 [![License](https://img.shields.io/badge/license-GPL--3.0--only-2EA44F.svg)](LICENSE)
 
-**Srpski** · [English](README.en.md)
+[Srpski](README.sr.md) · **English**
 
-Pokrenite reindeksiranje iz Magento Admin panela. Modul dodaje akcije **Reindex** i **Reindex ALL** u **System → Tools → Index Management**, pa administratori mogu da osveže indekse kataloga i pretrage bez terminala.
+Run reindexing from Magento Admin. The module adds **Reindex** and **Reindex ALL** to **System → Tools → Index Management** so administrators can refresh catalog and search indexes from the Admin panel.
 
-## Sadržaj
+## Table of contents
 
-1. [O modulu](#mb_adminreindex)
-2. [Šta je novo](#2-šta-je-novo)
-3. [Ključne funkcije, tehnologije, preduslovi i kompatibilnost](#3-ključne-funkcije-tehnologije-preduslovi-i-kompatibilnost)
-   - [3.1 Zašto je modul koristan za Magento administratore?](#31-zašto-je-modul-koristan-za-magento-administratore)
-   - [Ključne funkcije](#ključne-funkcije)
-   - [Tehnologije](#tehnologije)
-   - [Preduslovi](#preduslovi)
-   - [Kompatibilnost](#kompatibilnost)
-4. [Instalacija](#4-instalacija)
-   - [Instalacija putem Composera](#instalacija-putem-composera)
-   - [Ručna instalacija](#ručna-instalacija)
-5. [Ažuriranje](#5-ažuriranje)
-6. [Uklanjanje](#6-uklanjanje)
-7. [Upotreba](#7-upotreba)
-   - [Prvo podešavanje](#prvo-podešavanje)
-   - [Ponašanje pri reindeksiranju](#ponašanje-pri-reindeksiranju)
-8. [Konfiguracija](#8-konfiguracija)
-9. [Snimci ekrana](#9-snimci-ekrana)
-10. [Preuzimanje arhive](#10-preuzimanje-arhive)
-11. [Dokumentacija](#11-dokumentacija)
-12. [Licenca](#12-licenca)
+1. [Overview](#mb_adminreindex)
+2. [What's new](#2-whats-new)
+3. [Key features, tech stack, prerequisites and compatibility](#3-key-features-tech-stack-prerequisites-and-compatibility)
+   - [3.1 Why is the module useful for Magento administrators?](#31-why-is-the-module-useful-for-magento-administrators)
+   - [Key features](#key-features)
+   - [Tech stack](#tech-stack)
+   - [Prerequisites](#prerequisites)
+   - [Compatibility](#compatibility)
+4. [Installation](#4-installation)
+   - [Install with Composer](#install-with-composer)
+   - [Manual installation](#manual-installation)
+5. [Updating](#5-updating)
+6. [Removing](#6-removing)
+7. [Usage](#7-usage)
+   - [First-time setup](#first-time-setup)
+   - [Reindexing behavior](#reindexing-behavior)
+8. [Configuration](#8-configuration)
+9. [Screenshots](#9-screenshots)
+10. [Download](#10-download)
+11. [Documentation](#11-documentation)
+12. [License](#12-license)
 
-## 2. Šta je novo
+## 2. What's new
 
-Grana `main` prihvata i PHP 8.4 i 8.5 u Composer zahtevima. Verzija u metapodacima paketa je `1.0.2`. [Istorija verzija](docs/changelog.md)
+The `main` branch now accepts PHP 8.4 and 8.5 in its Composer requirements. The package metadata still identifies it as `1.0.2`. [Version history](docs/changelog.md)
 
-## 3. Ključne funkcije, tehnologije, preduslovi i kompatibilnost
+## 3. Key features, tech stack, prerequisites and compatibility
 
-### 3.1 Zašto je modul koristan za Magento administratore?
+### 3.1 Why is the module useful for Magento administrators?
 
-Kada je potrebno odmah osvežiti katalog ili rezultate pretrage, administrator sa dozvolom **Index Management** može da pokrene reindeksiranje i vidi ishod na istom ekranu.
+When catalog or search data needs an immediate refresh, an administrator with **Index Management** permission can start reindexing and see the result on the same screen.
 
-### Ključne funkcije
+### Key features
 
-- **Reindex** pokreće obradu izabranih indeksera i njihovih Magento zavisnosti.
-- **Reindex ALL** pokreće obradu svih konfigurisanih indeksera bez izbora redova.
-- Admin prikazuje ishod za uspešne, preskočene i neuspešne indekse.
+- **Reindex** processes the selected indexers and their Magento dependencies.
+- **Reindex ALL** processes every configured indexer without selecting rows.
+- Magento Admin displays messages for successful, skipped and failed indexers.
 
-### Tehnologije
+### Tech stack
 
-PHP i Magento Indexer API za obradu, Magento Admin layout XML i RequireJS za akcije u tabeli, Composer za distribuciju.
+PHP and the Magento Indexer API handle reindexing. Magento Admin layout XML and RequireJS add the grid actions. Composer handles package distribution.
 
-### Preduslovi
+### Prerequisites
 
-- Instaliran Magento 2 i pristup njegovom komandnom redu za instalaciju.
-- PHP koji podržava konkretna verzija Magenta. Paket prihvata PHP 8.1–8.5.
-- Composer za Composer instalaciju ili Git / ZIP arhiva za ručnu instalaciju.
+- A running Magento 2 installation and access to its command line for installation.
+- A PHP version supported by your Magento release. The package accepts PHP 8.1–8.5.
+- Composer for a Composer installation, or Git / a ZIP archive for a manual installation.
 
-### Kompatibilnost
+### Compatibility
 
-| Magento Open Source | Testirane verzije PHP-a |
+| Magento Open Source | Tested PHP versions |
 | --- | --- |
 | 2.4.7-p3 | 8.1, 8.2, 8.3 |
 | 2.4.9 | 8.5.4 |
 
-Obim prethodnih provera, uključujući izolovanu Composer proveru sa PHP 8.4, naveden je u [izveštaju o kompatibilnosti](docs/test-reports/compatibility.md).
+See the [compatibility report](docs/test-reports/compatibility.md) for the scope of previous checks, including the isolated Composer check on PHP 8.4.
 
-## 4. Instalacija
+## 4. Installation
 
-Izaberite jedan način instalacije. Magento i Composer komande izvršavajte iz korena Magento projekta.
+Choose one installation method. Run Magento and Composer commands from the Magento project root.
 
-### Instalacija putem Composera
+### Install with Composer
 
-Dodajte GitHub repozitorijum u Composer konfiguraciju Magento projekta i instalirajte paket sa grane `main`.
+Add the GitHub repository to the Magento project's Composer configuration and install the package from `main`.
 
 ```bash
 composer config repositories.mb-admin-reindex vcs https://github.com/marvikonvic/MB_AdminReindex.git
 composer require mb/module-admin-reindex:dev-main
 ```
 
-### Ručna instalacija
+### Manual installation
 
-Klonirajte repozitorijum direktno u putanju modula u Magento projektu.
+Clone the repository directly into the module path in your Magento project.
 
 ```bash
 git clone https://github.com/marvikonvic/MB_AdminReindex.git app/code/MB/AdminReindex
 ```
 
-Ako koristite [ZIP arhivu](#10-preuzimanje-arhive), raspakujte njen sadržaj u `app/code/MB/AdminReindex/`, tako da se `registration.php` nalazi direktno u tom direktorijumu.
+If you use the [ZIP archive](#10-download), extract its contents into `app/code/MB/AdminReindex/` so that `registration.php` is directly inside that directory.
 
-### Aktiviranje modula
+### Enable the module
 
-Posle izabranog načina instalacije izvršite:
+After installing the module, run:
 
 ```bash
 bin/magento module:enable MB_AdminReindex
@@ -101,64 +101,64 @@ bin/magento setup:upgrade
 bin/magento cache:clean
 ```
 
-U produkcionom režimu izvršite DI kompilaciju i ponovo izgradite statičke resurse za Admin prema proceduri projekta.
+In production mode, run DI compilation and rebuild Admin static assets as part of your normal deployment process.
 
-## 5. Ažuriranje
+## 5. Updating
 
-Za Composer instalaciju ažurirajte paket iz korena Magento projekta.
+For a Composer installation, update the package from the Magento project root.
 
 ```bash
 composer update mb/module-admin-reindex
 ```
 
-Za ručnu instalaciju zamenite sadržaj `app/code/MB/AdminReindex/` novom kopijom modula. Ako je modul instaliran pomoću `git clone`, pokrenite `git -C app/code/MB/AdminReindex pull --ff-only`.
+For a manual installation, replace the contents of `app/code/MB/AdminReindex/` with the updated module files. If you installed the module with `git clone`, run `git -C app/code/MB/AdminReindex pull --ff-only`.
 
-Posle ažuriranja pokrenite `bin/magento setup:upgrade` i `bin/magento cache:clean`. U produkciji primenite proceduru projekta za DI kompilaciju i Admin statičke resurse.
+After updating, run `bin/magento setup:upgrade` and `bin/magento cache:clean`. For production, follow your normal process for DI compilation and Admin static assets.
 
-## 6. Uklanjanje
+## 6. Removing
 
-Prvo isključite modul.
+Disable the module first.
 
 ```bash
 bin/magento module:disable MB_AdminReindex
 ```
 
-Za Composer instalaciju pokrenite `composer remove mb/module-admin-reindex`. Za ručnu instalaciju izmestite direktorijum `app/code/MB/AdminReindex/` iz Magento projekta. Zatim pokrenite `bin/magento setup:upgrade` i `bin/magento cache:clean`. U produkciji primenite proceduru projekta za DI kompilaciju i Admin statičke resurse.
+For a Composer installation, run `composer remove mb/module-admin-reindex`. For a manual installation, move `app/code/MB/AdminReindex/` outside the Magento project. Then run `bin/magento setup:upgrade` and `bin/magento cache:clean`. For production, follow your normal process for DI compilation and Admin static assets.
 
-## 7. Upotreba
+## 7. Usage
 
-### Prvo podešavanje
+### First-time setup
 
-Full Access administratori već imaju pristup. Za ograničenu Admin ulogu dodelite dozvolu **System → Tools → Index Management** u resursima uloge.
+Full Access administrators already have access. For a restricted Admin role, grant **System → Tools → Index Management** in the role resources.
 
-### Ponašanje pri reindeksiranju
+### Reindexing behavior
 
-U **System → Tools → Index Management** označite redove i izaberite **Reindex**, ili izaberite **Reindex ALL** bez označavanja redova. Potvrdite akciju i proverite poruke iznad tabele.
+In **System → Tools → Index Management**, select rows and choose **Reindex**, or choose **Reindex ALL** without selecting rows. Confirm the action and check the messages above the grid.
 
-Modul uvažava zavisnosti između indeksera, preskače indekse čija je obrada već u toku i nastavlja obradu ako pojedinačni indekser prijavi grešku. Reindeksiranje se izvršava u istom veb zahtevu. Ako obrada velikog kataloga može da prekorači PHP ili veb-server timeout, koristite Magento CLI:
+The module follows indexer dependencies, skips indexers that are already working, and continues after an individual indexer fails. Reindexing runs within the web request. If a large catalog could exceed PHP or web server timeouts, use the Magento CLI:
 
 ```bash
 bin/magento indexer:reindex
 ```
 
-## 8. Konfiguracija
+## 8. Configuration
 
-Pristup se podešava kroz postojeću Magento ACL dozvolu **Index Management** (`Magento_Indexer::index`). To je jedino podešavanje pristupa akcijama modula.
+The module uses the existing Magento **Index Management** ACL permission (`Magento_Indexer::index`) to control access to its actions.
 
-## 9. Snimci ekrana
+## 9. Screenshots
 
-![Reindex i Reindex ALL u Magento Admin tabeli Index Management](docs/screenshots/index-management-actions.png)
+![Reindex and Reindex ALL in the Magento Admin Index Management grid](docs/screenshots/index-management-actions.png)
 
-## 10. Preuzimanje arhive
+## 10. Download
 
-[Preuzmite ZIP arhivu grane main](https://github.com/marvikonvic/MB_AdminReindex/archive/refs/heads/main.zip).
+[Download the ZIP archive for main](https://github.com/marvikonvic/MB_AdminReindex/archive/refs/heads/main.zip).
 
-## 11. Dokumentacija
+## 11. Documentation
 
-- [Tehnička dokumentacija i staging kontrolna lista](docs/technical-documentation.md)
-- [Istorija verzija](docs/changelog.md)
-- [Izveštaj o testiranju kompatibilnosti](docs/test-reports/compatibility.md)
+- [Technical documentation and staging checklist](docs/technical-documentation.md)
+- [Version history](docs/changelog.md)
+- [Compatibility test report](docs/test-reports/compatibility.md)
 
-## 12. Licenca
+## 12. License
 
 [GNU General Public License v3.0 only](LICENSE).
