@@ -78,7 +78,7 @@ Dodajte GitHub repozitorijum u Composer konfiguraciju Magento projekta i instali
 
 ```bash
 composer config repositories.mb-admin-reindex vcs https://github.com/marvikonvic/MB_AdminReindex.git
-composer require mb/module-admin-reindex:dev-main
+composer require marvikonvic/module-admin-reindex:dev-main
 ```
 
 ### Ručna instalacija
@@ -108,7 +108,7 @@ U produkcionom režimu izvršite DI kompilaciju i ponovo izgradite statičke res
 Za Composer instalaciju ažurirajte paket iz korena Magento projekta.
 
 ```bash
-composer update mb/module-admin-reindex
+composer update marvikonvic/module-admin-reindex
 ```
 
 Za ručnu instalaciju zamenite sadržaj `app/code/MB/AdminReindex/` novom kopijom modula. Ako je modul instaliran pomoću `git clone`, pokrenite `git -C app/code/MB/AdminReindex pull --ff-only`.
@@ -123,7 +123,7 @@ Prvo isključite modul.
 bin/magento module:disable MB_AdminReindex
 ```
 
-Za Composer instalaciju pokrenite `composer remove mb/module-admin-reindex`. Za ručnu instalaciju izmestite direktorijum `app/code/MB/AdminReindex/` iz Magento projekta. Zatim pokrenite `bin/magento setup:upgrade` i `bin/magento cache:clean`. U produkciji primenite proceduru projekta za DI kompilaciju i Admin statičke resurse.
+Za Composer instalaciju pokrenite `composer remove marvikonvic/module-admin-reindex`. Za ručnu instalaciju izmestite direktorijum `app/code/MB/AdminReindex/` iz Magento projekta. Zatim pokrenite `bin/magento setup:upgrade` i `bin/magento cache:clean`. U produkciji primenite proceduru projekta za DI kompilaciju i Admin statičke resurse.
 
 ## 7. Upotreba
 
