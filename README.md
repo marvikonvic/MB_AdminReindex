@@ -78,7 +78,7 @@ Add the GitHub repository to the Magento project's Composer configuration and in
 
 ```bash
 composer config repositories.mb-admin-reindex vcs https://github.com/marvikonvic/MB_AdminReindex.git
-composer require mb/module-admin-reindex:dev-main
+composer require marvikonvic/module-admin-reindex:dev-main
 ```
 
 ### Manual installation
@@ -108,7 +108,7 @@ In production mode, run DI compilation and rebuild Admin static assets as part o
 For a Composer installation, update the package from the Magento project root.
 
 ```bash
-composer update mb/module-admin-reindex
+composer update marvikonvic/module-admin-reindex
 ```
 
 For a manual installation, replace the contents of `app/code/MB/AdminReindex/` with the updated module files. If you installed the module with `git clone`, run `git -C app/code/MB/AdminReindex pull --ff-only`.
@@ -123,7 +123,7 @@ Disable the module first.
 bin/magento module:disable MB_AdminReindex
 ```
 
-For a Composer installation, run `composer remove mb/module-admin-reindex`. For a manual installation, move `app/code/MB/AdminReindex/` outside the Magento project. Then run `bin/magento setup:upgrade` and `bin/magento cache:clean`. For production, follow your normal process for DI compilation and Admin static assets.
+For a Composer installation, run `composer remove marvikonvic/module-admin-reindex`. For a manual installation, move `app/code/MB/AdminReindex/` outside the Magento project. Then run `bin/magento setup:upgrade` and `bin/magento cache:clean`. For production, follow your normal process for DI compilation and Admin static assets.
 
 ## 7. Usage
 

@@ -1,5 +1,5 @@
 {
-    "name": "mb/module-admin-reindex",
+    "name": "marvikonvic/module-admin-reindex",
     "description": "Adds selected and all-index reindex actions to Magento Admin Index Management.",
     "type": "magento2-module",
     "version": "1.0.2",
