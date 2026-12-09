@@ -28,7 +28,9 @@ Pokrenite reindeksiranje iz Magento Admin panela. Modul dodaje akcije **Reindex*
    - [Prvo podešavanje](#prvo-podešavanje)
    - [Ponašanje pri reindeksiranju](#ponašanje-pri-reindeksiranju)
 8. [Konfiguracija](#8-konfiguracija)
-9. [Snimci ekrana](#9-snimci-ekrana)
+9. [Demo i snimci ekrana](#9-demo-i-snimci-ekrana)
+   - [Demo](#demo)
+   - [Snimci ekrana](#snimci-ekrana)
 10. [Preuzimanje arhive](#10-preuzimanje-arhive)
 11. [Dokumentacija](#11-dokumentacija)
 12. [Licenca](#12-licenca)
@@ -145,7 +147,13 @@ bin/magento indexer:reindex
 
 Pristup se podešava kroz postojeću Magento ACL dozvolu **Index Management** (`Magento_Indexer::index`). To je jedino podešavanje pristupa akcijama modula.
 
-## 9. Snimci ekrana
+## 9. Demo i snimci ekrana
+
+### Demo
+
+[Otvorite Stagento demo Admin](https://demo.stagento.com/admin_hooi9oz/)
+
+### Snimci ekrana
 
 ![Reindex i Reindex ALL u Magento Admin tabeli Index Management](docs/screenshots/index-management-actions.png)
 

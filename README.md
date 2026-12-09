@@ -28,7 +28,9 @@ Run reindexing from Magento Admin. The module adds **Reindex** and **Reindex ALL
    - [First-time setup](#first-time-setup)
    - [Reindexing behavior](#reindexing-behavior)
 8. [Configuration](#8-configuration)
-9. [Screenshots](#9-screenshots)
+9. [Demo and screenshots](#9-demo-and-screenshots)
+   - [Demo](#demo)
+   - [Screenshots](#screenshots)
 10. [Download](#10-download)
 11. [Documentation](#11-documentation)
 12. [License](#12-license)
@@ -145,7 +147,13 @@ bin/magento indexer:reindex
 
 The module uses the existing Magento **Index Management** ACL permission (`Magento_Indexer::index`) to control access to its actions.
 
-## 9. Screenshots
+## 9. Demo and screenshots
+
+### Demo
+
+[Open the Stagento demo Admin](https://demo.stagento.com/admin_hooi9oz/)
+
+### Screenshots
 
 ![Reindex and Reindex ALL in the Magento Admin Index Management grid](docs/screenshots/index-management-actions.png)
 
