@@ -1,5 +1,7 @@
 # MB_AdminReindex
 
+![MB_AdminReindex - Reindex from Magento 2 Admin](docs/images/admin-reindex-banner-en.png)
+
 [![Version](https://img.shields.io/badge/version-1.0.2-0A66C2.svg)](docs/changelog.md)
 [![Magento](https://img.shields.io/badge/Magento-2.4.9%20tested-EE672F.svg?logo=magento&logoColor=white)](docs/test-reports/compatibility.md)
 [![PHP](https://img.shields.io/badge/PHP-8.1--8.5-777BB4.svg?logo=php&logoColor=white)](composer.json)
